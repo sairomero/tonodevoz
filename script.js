@@ -52,6 +52,11 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
+        // Update WhatsApp links based on language
+        document.querySelectorAll('[data-wa-en][data-wa-es]').forEach(el => {
+            el.href = el.getAttribute(`data-wa-${lang}`);
+        });
+
         // Update HTML lang attribute
         document.documentElement.lang = lang;
     }

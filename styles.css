@@ -1840,7 +1840,7 @@ body {
         grid-template-columns: 1fr;
         min-height: auto;
     }
-    .hero-img { height: auto; }
+    .hero-img { display: none; }
     .hero-content { padding: 3rem 1.5rem 2.5rem; }
     .hero-title-item { font-size: 1.3rem; }
 }

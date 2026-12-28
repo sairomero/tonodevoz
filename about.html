@@ -3,39 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About & Contact | Sairy Romero | Tone of Voice Consultant</title>
-    <meta name="description" content="Venezuelan writer with 15+ years in Mexico. Senior copywriter specializing in tone of voice and brand communication strategy.">
-    <meta name="keywords" content="Sairy Romero, copywriter, brand voice consultant, verbal identity strategist, tone of voice expert">
+    <title>About | Sairy Romero | Tone of Voice Consultant</title>
+    <meta name="description" content="Venezuelan writer based in Mexico City. Senior writer specializing in tone of voice, verbal identity, and brand strategy.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
-    <!-- Language Toggle -->
-    <div class="lang-toggle">
-        <button class="lang-btn active" data-lang="en">EN</button>
-        <span class="lang-separator">/</span>
-        <button class="lang-btn" data-lang="es">ES</button>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="nav">
+    <nav class="top-nav">
         <a href="index.html" class="logo">Tono de Voz</a>
-        <div class="nav-links">
-            <a href="index.html" data-en="Services" data-es="Servicios">Services</a>
-            <a href="about.html" data-en="About & Contact" data-es="Acerca & Contacto">About & Contact</a>
+        <div class="top-nav-right">
+            <div class="top-nav-links">
+                <a href="index.html" data-en="Services" data-es="Servicios">Services</a>
+                <a href="about.html" data-en="About & Contact" data-es="Acerca & Contacto">About & Contact</a>
+                <a href="cv.html" data-en="CV" data-es="CV">CV</a>
+            </div>
+            <div class="lang-toggle">
+                <button class="lang-btn active" data-lang="en">EN</button>
+                <span class="lang-separator">/</span>
+                <button class="lang-btn" data-lang="es">ES</button>
+            </div>
         </div>
     </nav>
 
-    <!-- Page Header -->
     <section class="page-header">
         <div class="container">
             <h1 data-en="About" data-es="Acerca">About</h1>
         </div>
     </section>
 
-    <!-- About Section -->
     <section class="about-section">
         <div class="container about-content">
             <div class="about-image">
@@ -43,67 +41,26 @@
             </div>
             <div class="about-text">
                 <h2 data-en="Sairy Romero" data-es="Sairy Romero">Sairy Romero</h2>
-                <p data-en="Venezuelan writer based in Mexico City. Senior copywriter with 10+ years of experience crafting verbal identity and brand communication for international clients." data-es="Escritora venezolana radicada en Ciudad de México. Copywriter senior con más de 10 años de experiencia creando identidad verbal y comunicación de marca para clientes internacionales.">Venezuelan writer based in Mexico City. Senior copywriter with 10+ years of experience crafting verbal identity and brand communication for international clients.</p>
-                <p data-en="I help brands find the words that make them unmistakable. Whether you're building verbal identity from scratch or refining what already exists, I translate brand strategy into language that works—consistently, strategically, and memorably." data-es="Ayudo a las marcas a encontrar las palabras que las hacen inconfundibles. Ya sea que estés construyendo identidad verbal desde cero o refinando lo que ya existe, traduzco estrategia de marca en lenguaje que funciona—consistente, estratégica y memorablemente.">I help brands find the words that make them unmistakable. Whether you're building verbal identity from scratch or refining what already exists, I translate brand strategy into language that works—consistently, strategically, and memorably.</p>
-                <p data-en="Previously Senior Copywriter at Pharus Design & Alexandria Group. Worked with R/GA, Conway+Partners and other international agencies as Content Strategist. My background spans SEO consulting, UX writing, and brand journalism—including hosting a podcast interviewing creative directors and photographers." data-es="Previamente Copywriter Senior en Pharus Design & Alexandria Group. Trabajé con R/GA, Conway+Partners y otras agencias internacionales como Estratega de Contenido. Mi experiencia abarca consultoría SEO, UX writing y periodismo de marca—incluyendo conducir un podcast entrevistando directores creativos y fotógrafos.">Previously Senior Copywriter at Pharus Design & Alexandria Group. Worked with R/GA, Conway+Partners and other international agencies as Content Strategist. My background spans SEO consulting, UX writing, and brand journalism—including hosting a podcast interviewing creative directors and photographers.</p>
-                <p data-en="Published fiction writer." data-es="Escritora de ficción publicada.">Published fiction writer.</p>
-                <p data-en="Beyond tone of voice consulting, I write: commercials, brand narratives, campaign concepts, and anything else that requires sharp thinking and sharper words." data-es="Más allá de consultoría en tono de voz, escribo: comerciales, narrativas de marca, conceptos de campaña, y cualquier otra cosa que requiera pensamiento afilado y palabras más afiladas.">Beyond tone of voice consulting, I write: commercials, brand narratives, campaign concepts, and anything else that requires sharp thinking and sharper words.</p>
+                <p data-en="Venezuelan writer based in Mexico City." data-es="Escritora venezolana radicada en Ciudad de México.">Venezuelan writer based in Mexico City.</p>
+                <p data-en="Senior copywriter. Brand strategist. Fiction writer." data-es="Senior copywriter. Estratega de marca. Escritora de ficción.">Senior copywriter. Brand strategist. Fiction writer.</p>
+                <a href="https://www.linkedin.com/in/sairyromero/" target="_blank" class="linkedin-link" data-en="LinkedIn" data-es="LinkedIn">LinkedIn</a>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
     <section class="contact-section">
         <div class="container">
-            <h2 data-en="Get in Touch" data-es="Contacto">Get in Touch</h2>
-            <p class="contact-intro" data-en="Would you like to request a different service from me, like writing a commercial? I can do that too." data-es="¿Te gustaría solicitar un servicio diferente de mí, como escribir un comercial? También puedo hacer eso.">Would you like to request a different service from me, like writing a commercial? I can do that too.</p>
-
-            <form class="contact-form" id="contactForm">
-                <div class="form-group">
-                    <label for="name" data-en="Name" data-es="Nombre">Name</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="email" data-en="Email" data-es="Email">Email</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="company" data-en="Company / Brand (optional)" data-es="Empresa / Marca (opcional)">Company / Brand (optional)</label>
-                    <input type="text" id="company" name="company">
-                </div>
-
-                <div class="form-group">
-                    <label for="service" data-en="Service of Interest" data-es="Servicio de Interés">Service of Interest</label>
-                    <select id="service" name="service" required>
-                        <option value="" data-en="Select a service..." data-es="Selecciona un servicio...">Select a service...</option>
-                        <option value="package1" data-en="TOV Guidelines for Brands" data-es="Guía de TOV para Marcas">TOV Guidelines for Brands</option>
-                        <option value="package2" data-en="TOV Guidelines + Content Strategy" data-es="Guía de TOV + Estrategia de Contenido">TOV Guidelines + Content Strategy</option>
-                        <option value="package3" data-en="Personal Brand / Small Business Consulting" data-es="Consultoría para Marca Personal / Pequeño Negocio">Personal Brand / Small Business Consulting</option>
-                        <option value="other" data-en="Other (commercial, campaign, etc.)" data-es="Otro (comercial, campaña, etc.)">Other (commercial, campaign, etc.)</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label for="message" data-en="Message" data-es="Mensaje">Message</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-
-                <button type="submit" class="btn-primary" data-en="Send Message" data-es="Enviar Mensaje">Send Message</button>
-            </form>
-
-            <p class="form-note" data-en="I'll get back to you within 48 hours." data-es="Te responderé en 48 horas.">I'll get back to you within 48 hours.</p>
+            <h2 data-en="Get in touch" data-es="Contacto">Get in touch</h2>
+            <a href="mailto:sairyromerom@gmail.com" class="contact-email">sairyromerom@gmail.com</a>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 Tono de Voz. All rights reserved.</p>
         </div>
     </footer>
 
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=5"></script>
 </body>
 </html>

@@ -1703,7 +1703,7 @@ body {
 }
 
 @media (max-width: 768px) {
-    .brand-gallery { grid-template-columns: 1fr 1fr; }
+    .brand-gallery { grid-template-columns: 1fr; }
     .brand-gallery--wide { grid-template-columns: 1fr; }
 }
 

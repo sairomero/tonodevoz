@@ -15,8 +15,8 @@
     --color-card-bg: transparent;
     --color-accent: #F05A1A;
     --color-accent-hover: #DC4A0C;
-    --color-grey: #888888;
-    --color-grey-dark: #666666;
+    --color-grey: #aaaaaa;
+    --color-grey-dark: #888888;
     --color-border: rgba(255, 255, 255, 0.08);
     --font-serif: 'Cormorant Garamond', serif;
     --font-mono: 'IBM Plex Mono', monospace;
@@ -459,7 +459,7 @@ body.page-split {
 
 .left-tagline {
     font-size: 0.8rem;
-    color: #666;
+    color: #888;
     line-height: 1.6;
     font-weight: 300;
 }
@@ -472,7 +472,7 @@ body.page-split {
 
 .left-nav a {
     font-size: 0.8rem;
-    color: #666;
+    color: #888;
     letter-spacing: 0.03em;
     transition: color 0.3s;
     text-decoration: none;
@@ -978,7 +978,7 @@ body {
 }
 
 .concept-body p {
-    font-size: 0.88rem;
+    font-size: 1rem;
     color: var(--color-grey);
     line-height: 1.75;
     margin-bottom: 0.75rem;
@@ -1014,7 +1014,7 @@ body {
 }
 
 .pillar-desc {
-    font-size: 0.82rem;
+    font-size: 0.95rem;
     color: var(--color-grey);
     max-width: 60ch;
     line-height: 1.7;
@@ -1179,7 +1179,7 @@ body {
 .voice-col--are .voice-col-header { color: var(--color-accent); }
 
 .voice-col p {
-    font-size: 0.82rem;
+    font-size: 0.95rem;
     color: var(--color-grey-dark);
     margin-bottom: 0.55rem;
     max-width: none;
@@ -1758,27 +1758,27 @@ body {
 }
 
 .hero-tagline {
-    font-size: 1rem;
+    font-size: 1.05rem;
     font-weight: 300;
-    color: #666;
+    color: #aaa;
     max-width: 42ch;
     line-height: 1.7;
     margin-bottom: 1rem;
 }
 
 .hero-bio {
-    font-size: 0.95rem;
+    font-size: 1rem;
     font-weight: 300;
-    color: #555;
+    color: #888;
     max-width: 42ch;
     line-height: 1.7;
     margin-bottom: 0.75rem;
 }
 
 .hero-clients {
-    font-size: 0.95rem;
+    font-size: 1rem;
     font-weight: 300;
-    color: #555;
+    color: #888;
     max-width: 42ch;
     line-height: 1.7;
     margin-bottom: 0.75rem;

@@ -1786,16 +1786,17 @@ body {
 }
 
 .hero-linkedin {
-    display: inline-block;
+    display: inline;
     font-size: 1rem;
     font-weight: 500;
     letter-spacing: 0.03em;
     color: var(--color-accent);
-    border-bottom: 1px solid rgba(249, 115, 22, 0.4);
-    padding-bottom: 2px;
+    text-decoration: underline;
+    text-decoration-color: rgba(249, 115, 22, 0.4);
+    text-underline-offset: 3px;
     margin-top: 1.25rem;
     margin-bottom: 1rem;
-    transition: color 0.3s, border-color 0.3s;
+    transition: color 0.3s, text-decoration-color 0.3s;
 }
 
 .hero-linkedin:hover {
